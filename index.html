@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A romantic Valentine's Day proposal website">
+    <title>Will You Be My Valentine?</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" aria-hidden="true"></div>
+    
+    <!-- Audio Player -->
+    <div class="audio-control" role="button" tabindex="0" aria-label="Toggle background music">
+        <button id="audioToggle" class="audio-btn" aria-label="Play background music">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            </svg>
+        </button>
+        <audio id="bgMusic" loop preload="auto" autoplay muted>
+            <source src="vsong.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    
+    <!-- Photo Carousel -->
+    <div class="carousel-container" role="region" aria-label="Photo carousel">
+        <div class="swiper" id="photoCarousel">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <img src="WhatsApp Image 2026-02-08 at 1.35.35 PM (1).jpeg" alt="Romantic moment" loading="lazy">
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <img src="WhatsApp Image 2026-02-08 at 1.35.35 PM (2).jpeg" alt="Romantic moment" loading="lazy">
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <img src="WhatsApp Image 2026-02-08 at 1.35.35 PM (3).jpeg" alt="Romantic moment" loading="lazy">
+                </div>
+                <!-- Slide 4 -->
+                <div class="swiper-slide">
+                    <img src="WhatsApp Image 2026-02-08 at 1.35.35 PM (4).jpeg" alt="Romantic moment" loading="lazy">
+                    <div class="slide-caption">
+                        <span class="caption-line">You complete me</span>
+                    </div>
+                </div>
+                <!-- Slide 5 -->
+                <div class="swiper-slide">
+                    <img src="WhatsApp Image 2026-02-08 at 1.35.35 PM.jpeg" alt="Romantic moment" loading="lazy">
+                    <div class="slide-caption">
+                        <span class="caption-line">My heart belongs to you</span>
+                    </div>
+                </div>
+                <!-- Slide 6 -->
+                <div class="swiper-slide">
+                    <img src="WhatsApp Image 2026-02-08 at 1.36.25 PM.jpeg" alt="Romantic moment" loading="lazy">
+                    <div class="slide-caption">
+                        <span class="caption-line">Together forever</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Navigation arrows -->
+            <div class="swiper-button-next" aria-label="Next slide"></div>
+            <div class="swiper-button-prev" aria-label="Previous slide"></div>
+            <!-- Pagination dots -->
+            <div class="swiper-pagination" aria-label="Slide indicators"></div>
+        </div>
+    </div>
+    
+    <!-- Hero Section Overlay -->
+    <main class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="main-heading" id="mainHeading">Will you be my Valentine?</h1>
+            
+            <p class="intro-text">
+                "You have bewitched me body and soul" Ayanaa Lalwani, we're in this together.
+            </p>
+            
+            <div class="button-container">
+                <button id="yesBtn" class="btn btn-yes" aria-label="Yes, I will be your Valentine">
+                    <span class="btn-text">Yes</span>
+                    <span class="btn-shimmer"></span>
+                </button>
+                <button id="noBtn" class="btn btn-no" aria-label="No, I cannot be your Valentine">
+                    No
+                </button>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Success Page (Hidden initially) -->
+    <div id="successPage" class="success-page hidden">
+        <div class="success-background"></div>
+        <div class="success-border-images" id="successBorderImages"></div>
+        <div class="success-content">
+            <div class="success-ornament"></div>
+            <h2 class="success-heading">Yes!</h2>
+            <p class="success-subheading">so happy you said yes man (u lowkey had to tho)</p>
+            <p class="success-message">head to your locker bebs</p>
+        </div>
+    </div>
+    
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+    
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+
